@@ -21,23 +21,23 @@ const dict = {
   contact: { en: 'Contact', pcm: 'Contact Us', yo: 'Kàn Sí Wa', ha: 'Tuntuɓe Mu', ig: 'Kpọtụrụ Anyị' },
   hub: { en: 'League Hub', pcm: 'League Hub', yo: 'Ibùdó Líìgì', ha: 'Cibiyar Gasa', ig: 'Ebe Asọmpi' },
   tickets: { en: 'Get Tickets', pcm: 'Buy Ticket', yo: 'Ra Tíkẹ́ẹ̀tì', ha: 'Sayi Tikiti', ig: 'Zụta Tiketi' },
-  explore: { en: 'Explore NBCL', pcm: 'Check NBCL', yo: 'Ṣàwárí NBCL', ha: 'Bincika NBCL', ig: 'Chọpụta NBCL' },
+  explore: { en: 'Explore LBCL', pcm: 'Check LBCL', yo: 'Ṣàwárí LBCL', ha: 'Bincika LBCL', ig: 'Chọpụta LBCL' },
   fixtures: { en: 'View All Fixtures', pcm: 'See All Fixtures', yo: 'Wo Gbogbo Ìdíje', ha: 'Duba Duk Wasanni', ig: 'Lee Egwuregwu Niile' },
   learn: { en: 'Learn More', pcm: 'Learn More', yo: 'Kọ́ Síi', ha: 'Ƙara Koyo', ig: 'Mụtakwuo' },
   read: { en: 'Read More', pcm: 'Read Am', yo: 'Ka Síi', ha: 'Karanta Ƙari', ig: 'Gụkwuo' },
   profile: { en: 'View Profile', pcm: 'See Profile', yo: 'Wo Àkọsílẹ̀', ha: 'Duba Bayani', ig: 'Lee Profaịlụ' },
   nextGame: { en: 'Next Game', pcm: 'Next Match', yo: 'Ìdíje Tó Kàn', ha: 'Wasa Na Gaba', ig: 'Egwuregwu Na-abịa' },
-  heroA: { en: 'This is our game.', pcm: 'Naija, na our game!', yo: 'Ère wa ni èyí.', ha: 'Wasanmu ne wannan.', ig: 'Egwu anyị bụ nke a.' },
-  heroB: { en: 'This is our pride.', pcm: 'Na our pride.', yo: 'Ìyì wa ni èyí.', ha: 'Alfaharinmu ne.', ig: 'Nganga anyị bụ nke a.' },
+  heroA: { en: 'Our community, ', pcm: 'Naija, na our game!', yo: 'Ère wa ni èyí.', ha: 'Wasanmu ne wannan.', ig: 'Egwu anyị bụ nke a.' },
+  heroB: { en: 'Our league.', pcm: 'Na our pride.', yo: 'Ìyì wa ni èyí.', ha: 'Alfaharinmu ne.', ig: 'Nganga anyị bụ nke a.' },
   heroSub: {
-    en: 'Experience the passion, energy and talent of Nigerian basketball. Discover the game, celebrate our players and be part of the NBCL movement.',
-    pcm: 'Come feel di passion, di energy and di talent of Naija basketball. Sabi di game, hail our players and join di NBCL movement.',
-    yo: 'Ní ìrírí ìtara, agbára àti ẹ̀bùn bọ́ọ̀lù-àpẹ̀rẹ̀ Nàìjíríà. Mọ eré náà, ṣe ayẹyẹ àwọn òṣèré wa, kí o sì darapọ̀ mọ́ ẹgbẹ́ NBCL.',
-    ha: 'Ka ji daɗin sha’awa, kuzari da hazakar ƙwallon kwando ta Najeriya. Gano wasan, yaba wa ’yan wasanmu, ka shiga tafiyar NBCL.',
-    ig: 'Nweta mmasị, ike na nkà nke bọọlụ basket Naịjirịa. Chọpụta egwuregwu ahụ, too ndị egwuregwu anyị, ma soro na njem NBCL.',
+    en: 'Experience the passion, energy and talent of Nigerian basketball. Discover the game, celebrate our players and be part of the LBCL movement.',
+    pcm: 'Come feel di passion, di energy and di talent of Naija basketball. Sabi di game, hail our players and join di LBCL movement.',
+    yo: 'Ní ìrírí ìtara, agbára àti ẹ̀bùn bọ́ọ̀lù-àpẹ̀rẹ̀ Nàìjíríà. Mọ eré náà, ṣe ayẹyẹ àwọn òṣèré wa, kí o sì darapọ̀ mọ́ ẹgbẹ́ LBCL.',
+    ha: 'Ka ji daɗin sha’awa, kuzari da hazakar ƙwallon kwando ta Najeriya. Gano wasan, yaba wa ’yan wasanmu, ka shiga tafiyar LBCL.',
+    ig: 'Nweta mmasị, ike na nkà nke bọọlụ basket Naịjirịa. Chọpụta egwuregwu ahụ, too ndị egwuregwu anyị, ma soro na njem LBCL.',
   },
   motto: {
-    en: 'Built for Nigeria. Made for the game.',
+    en: 'Our community, Our league.',
     pcm: 'We build am for Naija. We make am for di game.',
     yo: 'A kọ́ ọ fún Nàìjíríà. A ṣe é fún eré náà.',
     ha: 'An gina shi don Najeriya. An yi shi don wasan.',
@@ -52,5 +52,5 @@ export function t(lang: Lang, key: TKey): string {
   return dict[key][lang] ?? dict[key].en
 }
 
-export const LEAGUE_HUB_URL = 'https://league.nbcl.ng'
-export const TICKETS_URL = 'https://tickets.nbcl.ng'
+export const LEAGUE_HUB_URL = 'https://league.LBCL.ng'
+export const TICKETS_URL = 'https://tickets.LBCL.ng'

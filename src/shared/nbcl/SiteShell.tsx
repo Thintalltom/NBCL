@@ -4,7 +4,7 @@ import { SiteNav } from './SiteNav'
 import { SiteFooter } from './SiteFooter'
 import type { Page, SiteProps } from './types'
 
-/** Nav + gentle page fade-in + footer, shared by every NBCL screen. */
+/** Nav + gentle page fade-in + footer, shared by every LBCL screen. */
 export function SiteShell({ page, lang = 'en', onLangChange, onNavigate, children }: SiteProps & { page: Page; children: React.ReactNode }) {
   return (
     <MotionConfig reducedMotion="user">

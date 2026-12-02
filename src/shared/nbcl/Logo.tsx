@@ -9,11 +9,11 @@ export function Logo({ tone = 'light', compact = false }: { tone?: 'light' | 'da
       </span>
       <span className="flex flex-col leading-none">
         <span className={`font-display text-[26px] font-extrabold tracking-wide ${tone === 'light' ? 'text-white' : 'text-charcoal'}`}>
-          NBCL
+          LBCL
         </span>
         {!compact && (
           <span className={`mt-0.5 hidden text-[10.5px] font-medium tracking-wide sm:block ${tone === 'light' ? 'text-white/60' : 'text-muted'}`}>
-            Nigerian Basketball League
+            Lagos Basketball Community League
           </span>
         )}
       </span>

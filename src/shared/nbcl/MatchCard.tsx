@@ -40,7 +40,6 @@ export function MatchCard({ lang = 'en' }: { lang?: Lang }) {
         </div>
 
         <div className="flex flex-col gap-2 sm:flex-row lg:flex-col xl:flex-row">
-          <Button variant="green" href={TICKETS_URL}>{t(lang, 'tickets')}</Button>
           <Button variant="outline-dark" href={`${LEAGUE_HUB_URL}/fixtures`} external>
             {t(lang, 'fixtures')}
           </Button>

@@ -45,7 +45,7 @@ export function SiteNav({
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-charcoal/95 backdrop-blur-md">
       <nav aria-label="Main" className="mx-auto flex h-[72px] max-w-[1280px] items-center justify-between gap-4 px-5 md:px-8 xl:px-16">
-        <a href="#home" onClick={go('home')} aria-label="NBCL home" className="shrink-0">
+        <a href="#home" onClick={go('home')} aria-label="LBCL home" className="shrink-0">
           <Logo />
         </a>
 

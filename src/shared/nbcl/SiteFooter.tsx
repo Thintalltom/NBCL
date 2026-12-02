@@ -26,12 +26,8 @@ export function SiteFooter({
     <footer className="pattern-steps bg-charcoal text-white">
       <div className="mx-auto max-w-[1280px] px-5 md:px-8 xl:px-16">
         <p className="border-b border-white/10 py-12 font-display text-[40px] font-extrabold uppercase leading-[0.95] tracking-tight sm:text-[56px] md:py-16 lg:text-[72px]">
-          {t(lang, 'motto').split('. ').map((part, i, arr) => (
-            <span key={i} className={`block ${i === 1 ? 'text-yellow' : ''}`}>
-              {part}
-              {i < arr.length - 1 ? '.' : ''}
-            </span>
-          ))}
+          <span className="block">Our community,</span>
+          <span className="block text-yellow">Our league.</span>
         </p>
 
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
@@ -40,14 +36,14 @@ export function SiteFooter({
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-white/60">
               Community basketball, played at the highest level Lagos has seen — and growing across Nigeria.
             </p>
-            <ul className="mt-5 flex gap-1" aria-label="NBCL on social media">
+            <ul className="mt-5 flex gap-1" aria-label="LBCL on social media">
               {SOCIALS.map((s) => (
                 <li key={s.name}>
                   <a
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`NBCL on ${s.name}`}
+                    aria-label={`LBCL on ${s.name}`}
                     className="grid size-11 place-items-center rounded-full border border-white/15 text-white/80 transition-colors duration-150 hover:border-yellow hover:text-yellow"
                   >
                     {s.icon}
@@ -78,18 +74,18 @@ export function SiteFooter({
                   {t(lang, 'hub')} <ArrowUpRight className="size-3.5" aria-hidden />
                 </a>
               </li>
-              {['Fixtures', 'Results', 'Standings', 'Teams'].map((l) => (
+              {/* {['Fixtures', 'Results', 'Standings', 'Teams'].map((l) => (
                 <li key={l}>
                   <a href={`${LEAGUE_HUB_URL}/${l.toLowerCase()}`} target="_blank" rel="noopener noreferrer" className={linkCls}>
                     {l}
                   </a>
                 </li>
-              ))}
-              <li>
+              ))} */}
+              {/* <li>
                 <a href={TICKETS_URL} className={linkCls}>
                   {t(lang, 'tickets')}
                 </a>
-              </li>
+              </li> */}
             </ul>
           </div>
 
@@ -125,9 +121,9 @@ export function SiteFooter({
             <ul className="mt-6 flex flex-col gap-2 text-[14px] text-white/70">
               <li className="flex items-center gap-2">
                 <Mail className="size-4 text-white/40" aria-hidden />
-                <a href="mailto:hello@nbcl.ng" className="hover:text-white">hello@nbcl.ng</a>
+                <a href="mailto:hello@LBCL.ng" className="hover:text-white">hello@LBCL.ng</a>
                 <span className="text-white/30">·</span>
-                <a href="mailto:partners@nbcl.ng" className="hover:text-white">Sponsorship</a>
+                <a href="mailto:lagosbasketballcommunityinfo@gmail.com" className="hover:text-white">Sponsorship</a>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="size-4 text-white/40" aria-hidden />
@@ -135,14 +131,14 @@ export function SiteFooter({
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="size-4 text-white/40" aria-hidden />
-                Teslim Balogun Stadium, Surulere, Lagos
+                First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA.
               </li>
             </ul>
           </div>
         </div>
 
         <div className="flex flex-col-reverse items-start justify-between gap-4 border-t border-white/10 py-6 text-[13px] text-white/45 sm:flex-row sm:items-center">
-          <p>© 2026 Nigerian Basketball League. All rights reserved.</p>
+          <p>© 2026 Lagos Basketball Community League. All rights reserved.</p>
           <div className="flex items-center gap-4">
             <a href="#privacy" className="hover:text-white">Privacy</a>
             <a href="#terms" className="hover:text-white">Terms</a>

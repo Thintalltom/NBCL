@@ -26,7 +26,7 @@ export default function News(props: Props) {
           <h1 className="font-display text-[44px] leading-[0.9] font-extrabold uppercase tracking-tight sm:text-[64px] lg:text-[80px]">
             {t(lang, 'news')}
           </h1>
-          <p className="mt-3 max-w-lg text-[16px] text-charcoal/70">Stories from the court, the community and everywhere NBCL is played.</p>
+          <p className="mt-3 max-w-lg text-[16px] text-charcoal/70">Stories from the court, the community and everywhere LBCL is played.</p>
         </Container>
       </section>
 

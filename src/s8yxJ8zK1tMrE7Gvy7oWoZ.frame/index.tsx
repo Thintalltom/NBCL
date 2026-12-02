@@ -70,7 +70,7 @@ export default function Article(props: Props) {
 
       <section aria-labelledby="more" className="border-t border-line bg-white py-14 md:py-20">
         <Container>
-          <h2 id="more" className="font-display text-[30px] font-extrabold uppercase sm:text-[36px]">More from NBCL</h2>
+          <h2 id="more" className="font-display text-[30px] font-extrabold uppercase sm:text-[36px]">More from LBCL</h2>
           <div className="mt-8 grid gap-10 md:grid-cols-3 md:gap-8">
             {related.map((r) => (
               <NewsCard key={r.id} article={r} lang={lang} onOpen={() => onNavigate?.('article', r.id)} />

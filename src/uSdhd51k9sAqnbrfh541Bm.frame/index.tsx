@@ -46,12 +46,12 @@ export default function Contact(props: Props) {
             </dl>
             <ul className="mt-6 space-y-2 text-[15px] text-charcoal/75">
               <li className="flex items-center gap-2"><Phone className="size-4 text-green" aria-hidden /><a href="tel:+2348001234567">+234 800 123 4567</a> · Mon–Fri, 9 AM–5 PM</li>
-              <li className="flex items-start gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-green" aria-hidden />NBCL Office, Teslim Balogun Stadium, Surulere, Lagos</li>
+              <li className="flex items-start gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-green" aria-hidden />LBCL Office, Teslim Balogun Stadium, Surulere, Lagos</li>
             </ul>
-            <ul className="mt-6 flex gap-2" aria-label="NBCL on social media">
+            <ul className="mt-6 flex gap-2" aria-label="LBCL on social media">
               {SOCIALS.map((s) => (
                 <li key={s.name}>
-                  <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={`NBCL on ${s.name}`} className="grid size-11 place-items-center rounded-full border border-charcoal/15 text-charcoal/75 transition-colors duration-150 hover:bg-charcoal hover:text-white">
+                  <a href={s.href} target="_blank" rel="noopener noreferrer" aria-label={`LBCL on ${s.name}`} className="grid size-11 place-items-center rounded-full border border-charcoal/15 text-charcoal/75 transition-colors duration-150 hover:bg-charcoal hover:text-white">
                     {s.icon}
                   </a>
                 </li>
@@ -66,7 +66,7 @@ export default function Contact(props: Props) {
                 <CheckCircle2 className="size-10 text-green" aria-hidden />
                 <h2 className="mt-4 font-display text-[32px] leading-none font-extrabold uppercase">Message received.</h2>
                 <p className="mt-3 max-w-sm text-[16px] text-charcoal/70">
-                  Thanks for reaching out. The {isSponsor ? 'partnerships' : 'NBCL'} team will reply to your email within two working days.
+                  Thanks for reaching out. The {isSponsor ? 'partnerships' : 'LBCL'} team will reply to your email within two working days.
                 </p>
                 <button onClick={() => setSent(false)} className="mt-6 min-h-11 text-[15px] font-semibold text-green underline-offset-4 hover:underline">
                   Send another message
@@ -148,8 +148,8 @@ function Field({ label, id, type = 'text', autoComplete }: { label: string; id: 
 const TOPICS = ['General enquiry', 'Sponsorship & partnership', 'Media & press', 'Tickets']
 
 const DESKS = [
-  { title: 'General enquiries', text: 'Anything about the league, events or getting involved.', email: 'hello@nbcl.ng' },
-  { title: 'Sponsorship & partnerships', text: 'Brand partnerships, team sponsorship and community programmes.', email: 'partners@nbcl.ng' },
-  { title: 'Media & press', text: 'Accreditation, interviews and photo requests.', email: 'media@nbcl.ng' },
-  { title: 'League operations', text: 'Teams, player registration and officiating.', email: 'operations@nbcl.ng' },
+  { title: 'General enquiries', text: 'Anything about the league, events or getting involved.', email: 'hello@LBCL.ng' },
+  { title: 'Sponsorship & partnerships', text: 'Brand partnerships, team sponsorship and community programmes.', email: 'partners@LBCL.ng' },
+  { title: 'Media & press', text: 'Accreditation, interviews and photo requests.', email: 'media@LBCL.ng' },
+  { title: 'League operations', text: 'Teams, player registration and officiating.', email: 'operations@LBCL.ng' },
 ]

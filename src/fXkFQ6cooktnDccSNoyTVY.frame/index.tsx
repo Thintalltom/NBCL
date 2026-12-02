@@ -28,6 +28,8 @@ export default function Home(props: Props) {
         <img
           src={heroBg}
           alt="A player in green rises for a one-handed dunk in front of a packed Lagos arena"
+          fetchPriority="high"
+          decoding="async"
           className="absolute inset-0 -z-10 size-full object-cover object-[62%_center]"
         />
         <div className="absolute inset-0 -z-10 bg-charcoal/55" />
@@ -61,7 +63,7 @@ export default function Home(props: Props) {
               transition={{ duration: 0.3, ease }}
               className="mt-8 flex flex-col gap-3 sm:flex-row"
             >
-              <Button variant="gold" href={TICKETS_URL}>{t(lang, 'tickets')}</Button>
+              {/* <Button variant="gold" href={TICKETS_URL}>{t(lang, 'tickets')}</Button> */}
               <Button variant="outline-light" onClick={() => onNavigate?.('game')}>{t(lang, 'explore')}</Button>
             </motion.div>
           </motion.div>
@@ -91,7 +93,7 @@ export default function Home(props: Props) {
           <Reveal>
             <SectionTitle id="about-title">More than basketball. This is our culture.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-              NBCL started on the outdoor courts of Lagos, where the talent was always there and the stage wasn’t.
+              LBCL started on the outdoor courts of Lagos, where the talent was always there and the stage wasn’t.
               Today we give Nigerian players a professional platform close to home with real seasons, real crowds
               and a path from the street court to the national team.
             </p>
@@ -170,7 +172,7 @@ export default function Home(props: Props) {
       <section aria-labelledby="latest-title" className="py-14 md:py-24">
         <Container>
           <Reveal className="flex flex-wrap items-end justify-between gap-4">
-            <SectionTitle id="latest-title">The latest from NBCL.</SectionTitle>
+            <SectionTitle id="latest-title">The latest from LBCL.</SectionTitle>
             <Button variant="outline-dark" onClick={() => onNavigate?.('news')}>All news</Button>
           </Reveal>
           <div className="mt-8 grid gap-10 md:mt-10 md:grid-cols-3 md:gap-8">
@@ -181,7 +183,7 @@ export default function Home(props: Props) {
             ))}
           </div>
 
-          <div className="mt-16 border-t border-line pt-8 md:mt-20">
+          {/* <div className="mt-16 border-t border-line pt-8 md:mt-20">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-10">
               <h2 className="shrink-0 text-[13px] font-semibold text-muted">Sponsors &amp; partners</h2>
               <ul className="grid flex-1 grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 lg:grid-cols-6">
@@ -192,7 +194,7 @@ export default function Home(props: Props) {
                 ))}
               </ul>
             </div>
-          </div>
+          </div> */}
         </Container>
       </section>
     </SiteShell>

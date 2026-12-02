@@ -8,7 +8,8 @@ import { Reveal } from '../shared/nbcl/Reveal'
 import { IMG } from '../shared/nbcl/data'
 import { LEAGUE_HUB_URL, TICKETS_URL, t, type Lang } from '../shared/nbcl/i18n'
 import type { SiteProps } from '../shared/nbcl/types'
-
+import TeamImage3 from '../assets/TeamImage3.jpg'
+import GameRule from '../assets/GameRule.jpg'
 type Props = Partial<typeof args> & SiteProps
 
 export default function TheGame(props: Props) {
@@ -17,9 +18,9 @@ export default function TheGame(props: Props) {
   return (
     <SiteShell page="game" lang={lang} onLangChange={onLangChange} onNavigate={onNavigate}>
       <PageHeader
-        title="The game, the NBCL way."
+        title="The game, the LBCL way."
         sub="Eight Lagos franchises. Fourteen weeks of regular season. One title. Here’s how it all works."
-        image={IMG.players}
+        image={TeamImage3}
         alt="A player in red drives past a defender in blue"
       />
 
@@ -30,7 +31,7 @@ export default function TheGame(props: Props) {
             <Reveal>
               <SectionTitle id="overview">Competition overview.</SectionTitle>
               <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-                NBCL is Nigeria’s community-rooted professional basketball league. Every franchise represents a real
+                LBCL is Nigeria’s community-rooted professional basketball league. Every franchise represents a real
                 Lagos neighbourhood, fields a roster built around local players and plays its home games in front of
                 the people it represents. Games are fast, physical and played to FIBA rules.
               </p>
@@ -76,10 +77,10 @@ export default function TheGame(props: Props) {
       <section aria-labelledby="rules" className="py-14 md:py-24">
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.5fr] lg:gap-16">
           <Reveal>
-            <SectionTitle id="rules" sub="NBCL follows FIBA rules, with a few league-specific additions to keep it local and competitive.">
+            <SectionTitle id="rules" sub="LBCL follows FIBA rules, with a few league-specific additions to keep it local and competitive.">
               Rules &amp; format.
             </SectionTitle>
-            <img src={IMG.coach} alt="A coach draws up a play during a timeout" className="mt-8 hidden aspect-[4/5] w-full rounded-2xl object-cover lg:block" />
+            <img src={GameRule} alt="A coach draws up a play during a timeout" className="mt-8 hidden aspect-[4/5] w-full rounded-2xl object-cover lg:block" />
           </Reveal>
           <dl className="divide-y divide-line border-y border-line">
             {RULES.map(([k, v]) => (
@@ -98,15 +99,16 @@ export default function TheGame(props: Props) {
           <Reveal>
             <SectionTitle id="season">Season 3 · 2026/27.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-              Games run every Friday evening and Saturday afternoon from October to March. Tickets start at ₦2,000,
-              and students with a valid ID get in free to regular-season games.
+              Games run every Friday evening and Saturday afternoon.
+               {/* from October to March. Tickets start at ₦2,000,
+              and students with a valid ID get in free to regular-season games. */}
             </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            {/* <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button variant="green" href={TICKETS_URL}>{t(lang, 'tickets')}</Button>
-            </div>
+            </div> */}
           </Reveal>
           <Reveal delay={0.06}>
-            <h3 className="text-[13px] font-semibold text-muted">Venues</h3>
+            <h3 className="text-[13px] font-semibold text-muted">Venue</h3>
             <ul className="mt-3 divide-y divide-line border-y border-line">
               {VENUES.map((v) => (
                 <li key={v.name} className="flex items-baseline justify-between gap-4 py-4">
@@ -128,7 +130,7 @@ export default function TheGame(props: Props) {
                 Fixtures, results &amp; standings live on the League Hub.
               </h2>
               <p className="mt-3 text-[16px] text-white/70">
-                Every score, table and box score is updated in real time on NBCL’s official competition site.
+                Every score, table and box score is updated in real time on LBCL’s official competition site.
               </p>
             </div>
             <div className="flex flex-col gap-3">
@@ -161,17 +163,17 @@ export const argTypes = {
 }
 
 const FACTS: [string, string][] = [
-  ['8', 'Franchises'],
+  ['4', 'Matches per week'],
   ['14', 'Regular-season games each'],
   ['4', 'Teams reach the playoffs'],
-  ['₦2k', 'Tickets from'],
+  // ['₦2k', 'Tickets from'],
 ]
 
 const STAGES = [
-  { title: 'Preseason', when: 'September', text: 'Open trials and the NBCL Draft, where franchises pick from the best community and university players.' },
+  { title: 'Preseason', when: 'September', text: 'Open trials and the LBCL Draft, where franchises pick from the best community and university players.' },
   { title: 'Regular season', when: 'October – February', text: 'Each team plays 14 games, home and away. Two points for a win, one for a loss.' },
   { title: 'Playoffs', when: 'March', text: 'The top four meet in best-of-three semi-finals. Higher seed hosts games one and three.' },
-  { title: 'Finals', when: 'Late March', text: 'A single championship game at Teslim Balogun Stadium, the biggest night of the NBCL year.' },
+  { title: 'Finals', when: 'Late March', text: 'A single championship game at Teslim Balogun Stadium, the biggest night of the LBCL year.' },
 ]
 
 const RULES: [string, string][] = [
@@ -184,8 +186,8 @@ const RULES: [string, string][] = [
 ]
 
 const VENUES = [
-  { name: 'Indoor Sports Hall, Teslim Balogun Stadium', area: 'Surulere' },
-  { name: 'Mobolaji Johnson Arena', area: 'Onikan' },
-  { name: 'Ikorodu Township Sports Centre', area: 'Ikorodu' },
-  { name: 'Lekki Phase 1 Community Court', area: 'Lekki' },
+  { name: 'First Bank Basketball & Games arena.', area: 'T.A LAGBAJA CANTONMENT, IKEJA' },
+  // { name: 'Mobolaji Johnson Arena', area: 'Onikan' },
+  // { name: 'Ikorodu Township Sports Centre', area: 'Ikorodu' },
+  // { name: 'Lekki Phase 1 Community Court', area: 'Lekki' },
 ]

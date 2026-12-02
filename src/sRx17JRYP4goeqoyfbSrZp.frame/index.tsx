@@ -146,7 +146,7 @@ export const argTypes = {
 
 function VideoTile({ v, large }: { v: (typeof VIDEOS)[number]; large?: boolean }) {
   return (
-    <a href="https://youtube.com/@nbcl" target="_blank" rel="noopener noreferrer" className="group block">
+    <a href="https://youtube.com/@LBCL" target="_blank" rel="noopener noreferrer" className="group block">
       <div className="relative overflow-hidden rounded-xl bg-black">
         <img src={v.src} alt="" className={`w-full object-cover opacity-85 transition-transform duration-300 ease-out group-hover:scale-[1.03] ${large ? 'aspect-[16/9]' : 'aspect-[16/9] lg:aspect-[2.2/1]'}`} />
         <span className={`absolute grid place-items-center rounded-full bg-yellow text-charcoal transition-transform duration-150 group-hover:scale-105 ${large ? 'bottom-5 left-5 size-16' : 'bottom-3 left-3 size-11'}`}>

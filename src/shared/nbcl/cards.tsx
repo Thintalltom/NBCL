@@ -15,6 +15,8 @@ export function PlayerCard({
         <img
           src={player.src}
           alt={`Portrait of ${player.name}`}
+          loading="lazy"
+          decoding="async"
           className="size-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.03]"
         />
         <span
@@ -44,6 +46,8 @@ export function NewsCard({ article, lang = 'en', onOpen }: { article: Article; l
         <img
           src={article.src}
           alt={article.alt}
+          loading="lazy"
+          decoding="async"
           className="aspect-[3/2] w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
         />
       </button>
@@ -56,7 +60,7 @@ export function NewsCard({ article, lang = 'en', onOpen }: { article: Article; l
         </button>
       </h3>
       <p className="mt-2 line-clamp-2 text-[15px] leading-relaxed text-charcoal/70">{article.excerpt}</p>
-      <button onClick={onOpen} className="mt-auto inline-flex min-h-11 items-center self-start pt-2 text-[14px] font-semibold text-green underline-offset-4 hover:underline">
+      <button onClick={onOpen} className="mt-auto cursor-pointer inline-flex min-h-11 items-center self-start pt-2 text-[14px] font-semibold text-green underline-offset-4 hover:underline">
         {t(lang, 'read')} →
       </button>
     </article>

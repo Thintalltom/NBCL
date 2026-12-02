@@ -16,8 +16,8 @@ export default function About(props: Props) {
   return (
     <SiteShell page="about" lang={lang} onLangChange={onLangChange} onNavigate={onNavigate}>
       <PageHeader
-        title="Built for Nigeria. Made for the game."
-        sub="NBCL is a community-rooted basketball league giving Nigerian talent a professional stage at home."
+        title="Our community, Our league."
+        sub="LBCL is a community-rooted basketball league giving Nigerian talent a professional stage at home."
         image={IMG.court}
         alt="An indoor Nigerian arena lit before a game"
       />
@@ -29,14 +29,13 @@ export default function About(props: Props) {
             <SectionTitle id="story">From the street court to the arena.</SectionTitle>
             <div className="mt-5 space-y-4 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
               <p>
-                NBCL began as the Lagos Basketball Community League — weekend games between neighbourhood teams on
-                cracked outdoor courts in Yaba, Surulere and Mushin. The crowds kept growing, and so did the standard.
+                LBCL began as the Lagos Basketball Community League weekend games between neighbourhood teams in Lagos.
               </p>
-              <p>
+              {/* <p>
                 We built the league so Nigeria’s best young players would not have to leave home to be seen. Today
-                NBCL runs a full indoor season, pays its players, and puts every game in front of fans, scouts and
+                LBCL runs a full indoor season, pays its players, and puts every game in front of fans, scouts and
                 cameras.
-              </p>
+              </p> */}
             </div>
           </Reveal>
           <Reveal delay={0.06}>
@@ -99,7 +98,7 @@ export default function About(props: Props) {
             <SectionTitle id="grassroots">Our commitment starts at the grassroots.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
               A share of every ticket funds free clinics, coach education and court refurbishments in the
-              communities our teams represent. NBCL players run the sessions — so the kids learning the game can
+              communities our teams represent. LBCL players run the sessions — so the kids learning the game can
               see exactly where it leads.
             </p>
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-line pt-6">
@@ -126,7 +125,7 @@ export default function About(props: Props) {
       <section className="py-14 md:py-20">
         <Container className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <p className="max-w-xl font-display text-[30px] leading-[1] font-extrabold uppercase sm:text-[40px]">
-            The best way to understand NBCL is to be in the building.
+            The best way to understand LBCL is to be in the building.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Button variant="green" href={TICKETS_URL}>{t(lang, 'tickets')}</Button>
@@ -147,10 +146,10 @@ export const argTypes = {
 }
 
 const HISTORY = [
-  { year: '2022', text: 'Six neighbourhood teams play the first Lagos Basketball Community League on outdoor courts.' },
-  { year: '2023', text: 'The league moves indoors to Teslim Balogun Stadium and sells out its first final.' },
-  { year: '2024', text: 'Free youth clinics launch in Mushin and Ajegunle, run by league players.' },
-  { year: '2026', text: 'Becomes NBCL: eight franchises, paid rosters and a national expansion plan.' },
+  { year: '2026', text: 'LBCL was officially launched in Setember 18.' },
+  // { year: '2023', text: 'The league moves indoors to Teslim Balogun Stadium and sells out its first final.' },
+  // { year: '2024', text: 'Free youth clinics launch in Mushin and Ajegunle, run by league players.' },
+  // { year: '2026', text: 'Becomes LBCL: eight franchises, paid rosters and a national expansion plan.' },
 ]
 
 const OBJECTIVES = [

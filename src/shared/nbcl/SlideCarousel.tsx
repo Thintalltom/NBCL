@@ -44,7 +44,7 @@ export function SlideCarousel({ slides, label, onOpen }: { slides: Slide[]; labe
             aria-roledescription="slide"
             aria-label={`${index + 1} of ${slides.length}: ${s.title}`}
           >
-            <img src={s.src} alt={s.alt} draggable={false} className="size-full  select-none" />
+            <img src={s.src} alt={s.alt} draggable={false} loading="lazy" decoding="async" className="size-full select-none" />
             <div className="absolute inset-x-0 bottom-0 bg-black/45 px-5 py-4 backdrop-blur-[2px] sm:inset-x-auto sm:bottom-6 sm:left-6 sm:max-w-md sm:rounded-xl sm:px-6">
               <p className="font-display text-[30px] leading-none font-extrabold uppercase text-white sm:text-[40px]">{s.title}</p>
               <p className="mt-1.5 text-[15px] text-white/85">{s.caption}</p>

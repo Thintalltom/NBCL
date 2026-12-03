@@ -79,13 +79,13 @@ export default function Home(props: Props) {
       </section>
 
       {/* 2 — Upcoming game */}
-      <section aria-label="Upcoming game" className="relative z-10">
+      {/* <section aria-label="Upcoming game" className="relative z-10">
         <Container className="-mt-14 md:-mt-20">
           <Reveal>
             <MatchCard lang={lang} />
           </Reveal>
         </Container>
-      </section>
+      </section> */}
 
       {/* 3 — About */}
       <section aria-labelledby="about-title" className="py-14 md:py-24">

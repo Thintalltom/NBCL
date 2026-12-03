@@ -4,7 +4,8 @@ import { ArrowUpRight, Menu, X } from 'lucide-react'
 import { Logo } from './Logo'
 import { Button } from './Button'
 import { LanguageSelect } from './LanguageSelect'
-import { LEAGUE_HUB_URL, TICKETS_URL, t, type Lang } from './i18n'
+import { ChevronDown } from 'lucide-react'
+import { LEAGUE_HUB_URL, SCHOOL_URL, WB2_URL, TICKETS_URL, t, type Lang } from './i18n'
 import type { Page } from './types'
 
 const LINKS: { page: Page; key: 'home' | 'about' | 'game' | 'news' | 'media' }[] = [
@@ -13,6 +14,12 @@ const LINKS: { page: Page; key: 'home' | 'about' | 'game' | 'news' | 'media' }[]
   { page: 'game', key: 'game' },
   { page: 'news', key: 'news' },
   { page: 'media', key: 'media' },
+]
+
+const HUB_LINKS = [
+  { label: 'League', href: LEAGUE_HUB_URL },
+  { label: 'Secondary School Circuit', href: SCHOOL_URL },
+  { label: 'WB2', href: WB2_URL },
 ]
 
 export function SiteNav({
@@ -27,13 +34,16 @@ export function SiteNav({
   onNavigate?: (p: Page) => void
 }) {
   const [open, setOpen] = useState(false)
+  const [hubOpen, setHubOpen] = useState(false)
 
   useEffect(() => {
-    if (!open) return
-    const esc = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+    if (!open && !hubOpen) return
+    const esc = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { setOpen(false); setHubOpen(false) }
+    }
     document.addEventListener('keydown', esc)
     return () => document.removeEventListener('keydown', esc)
-  }, [open])
+  }, [open, hubOpen])
 
   const go = (p: Page) => (e: React.MouseEvent) => {
     e.preventDefault()
@@ -65,16 +75,41 @@ export function SiteNav({
               </a>
             </li>
           ))}
-          <li>
-            <a
-              href={LEAGUE_HUB_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+          <li className="relative">
+            <button
+              onClick={() => setHubOpen((o) => !o)}
+              aria-expanded={hubOpen}
               className="flex min-h-11 items-center gap-1 whitespace-nowrap px-3 text-[14px] font-medium text-white/65 transition-colors duration-150 hover:text-white"
             >
               {t(lang, 'hub')}
-              <ArrowUpRight className="size-3.5" aria-hidden />
-            </a>
+              <ChevronDown className={`size-3.5 transition-transform duration-200 ${hubOpen ? 'rotate-180' : ''}`} aria-hidden />
+            </button>
+            <AnimatePresence>
+              {hubOpen && (
+                <motion.ul
+                  initial={{ opacity: 0, y: -6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  transition={{ duration: 0.15, ease: 'easeOut' }}
+                  className="absolute top-full left-0 mt-1 w-52 overflow-hidden rounded-xl border border-white/10 bg-charcoal shadow-xl"
+                >
+                  {HUB_LINKS.map((item) => (
+                    <li key={item.href}>
+                      <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        onClick={() => setHubOpen(false)}
+                        className="flex items-center justify-between px-4 py-3 text-[14px] font-medium text-white/70 transition-colors hover:bg-white/5 hover:text-white"
+                      >
+                        {item.label}
+                        <ArrowUpRight className="size-3.5 text-yellow" aria-hidden />
+                      </a>
+                    </li>
+                  ))}
+                </motion.ul>
+              )}
+            </AnimatePresence>
           </li>
         </ul>
 
@@ -124,14 +159,39 @@ export function SiteNav({
                 </li>
               ))}
               <li>
-                <a
-                  href={LEAGUE_HUB_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex min-h-14 items-center gap-2 border-b border-white/10 font-display text-[28px] font-bold uppercase tracking-wide text-white"
+                <button
+                  onClick={() => setHubOpen((o) => !o)}
+                  className="flex w-full min-h-14 items-center justify-between border-b border-white/10 font-display text-[28px] font-bold uppercase tracking-wide text-white"
                 >
-                  {t(lang, 'hub')} <ArrowUpRight className="size-6 text-yellow" aria-hidden />
-                </a>
+                  {t(lang, 'hub')}
+                  <ChevronDown className={`size-6 text-yellow transition-transform duration-200 ${hubOpen ? 'rotate-180' : ''}`} aria-hidden />
+                </button>
+                <AnimatePresence>
+                  {hubOpen && (
+                    <motion.ul
+                      initial={{ opacity: 0, height: 0 }}
+                      animate={{ opacity: 1, height: 'auto' }}
+                      exit={{ opacity: 0, height: 0 }}
+                      transition={{ duration: 0.2, ease: 'easeOut' }}
+                      className="overflow-hidden"
+                    >
+                      {HUB_LINKS.map((item) => (
+                        <li key={item.href}>
+                          <a
+                            href={item.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={() => { setHubOpen(false); setOpen(false) }}
+                            className="flex items-center justify-between border-b border-white/5 py-3 pl-4 text-[18px] font-medium text-white/70 hover:text-white"
+                          >
+                            {item.label}
+                            <ArrowUpRight className="size-5 text-yellow" aria-hidden />
+                          </a>
+                        </li>
+                      ))}
+                    </motion.ul>
+                  )}
+                </AnimatePresence>
               </li>
               {/* <li className="pt-5">
                 <Button variant="gold" href={TICKETS_URL} className="w-full">

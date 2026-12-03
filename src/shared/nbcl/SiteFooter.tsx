@@ -3,7 +3,7 @@ import { ArrowUpRight, Mail, MapPin, Phone } from 'lucide-react'
 import { Logo } from './Logo'
 import { LanguageSelect } from './LanguageSelect'
 import { SOCIALS } from './SocialIcons'
-import { LEAGUE_HUB_URL, TICKETS_URL, t, type Lang } from './i18n'
+import { LEAGUE_HUB_URL, SCHOOL_URL, WB2_URL, TICKETS_URL, t, type Lang } from './i18n'
 import type { Page } from './types'
 
 export function SiteFooter({
@@ -67,25 +67,23 @@ export function SiteFooter({
           </nav>
 
           <div className="lg:col-span-2">
-            <h2 className="text-[12px] font-semibold uppercase tracking-[0.12em] text-white/45">League</h2>
+            <h2 className="text-[12px] font-semibold uppercase tracking-[0.12em] text-white/45">League Hub</h2>
             <ul className="mt-3 flex flex-col">
               <li>
-                <a href={LEAGUE_HUB_URL} target="_blank" rel="noopener noreferrer" className={`${linkCls} font-semibold text-yellow! hover:text-white!`}>
-                  {t(lang, 'hub')} <ArrowUpRight className="size-3.5" aria-hidden />
+                <a href={LEAGUE_HUB_URL} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                  League <ArrowUpRight className="size-3.5" aria-hidden />
                 </a>
               </li>
-              {/* {['Fixtures', 'Results', 'Standings', 'Teams'].map((l) => (
-                <li key={l}>
-                  <a href={`${LEAGUE_HUB_URL}/${l.toLowerCase()}`} target="_blank" rel="noopener noreferrer" className={linkCls}>
-                    {l}
-                  </a>
-                </li>
-              ))} */}
-              {/* <li>
-                <a href={TICKETS_URL} className={linkCls}>
-                  {t(lang, 'tickets')}
+              <li>
+                <a href={SCHOOL_URL} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                  Secondary School Circuit <ArrowUpRight className="size-3.5" aria-hidden />
                 </a>
-              </li> */}
+              </li>
+              <li>
+                <a href={WB2_URL} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                  WB2 <ArrowUpRight className="size-3.5" aria-hidden />
+                </a>
+              </li>
             </ul>
           </div>
 

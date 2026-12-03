@@ -7,7 +7,7 @@ import { Reveal } from '../shared/nbcl/Reveal'
 import { IMG } from '../shared/nbcl/data'
 import { TICKETS_URL, t, type Lang } from '../shared/nbcl/i18n'
 import type { SiteProps } from '../shared/nbcl/types'
-
+import Coach from '../assets/CoashAction1.jpg'
 type Props = Partial<typeof args> & SiteProps
 
 export default function About(props: Props) {
@@ -58,14 +58,14 @@ export default function About(props: Props) {
           <Reveal>
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow">Our mission</h2>
             <p className="mt-4 font-display text-[30px] leading-[1.05] font-bold sm:text-[36px]">
-              To give Nigerian basketball talent a professional, visible and sustainable home — and to make every
+              To give Lagosian basketball talent a professional, visible and sustainable home — and to make every
               game a celebration for the community around it.
             </p>
           </Reveal>
           <Reveal delay={0.06}>
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow">Our vision</h2>
             <p className="mt-4 font-display text-[30px] leading-[1.05] font-bold sm:text-[36px]">
-              A Nigeria where basketball is a weekend ritual in every city, and the path from local court to world
+              A Lagos where basketball is a weekend ritual in every city, and the path from local court to world
               stage runs through home.
             </p>
           </Reveal>
@@ -97,15 +97,13 @@ export default function About(props: Props) {
           <Reveal className="md:order-2">
             <SectionTitle id="grassroots">Our commitment starts at the grassroots.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-              A share of every ticket funds free clinics, coach education and court refurbishments in the
-              communities our teams represent. LBCL players run the sessions — so the kids learning the game can
-              see exactly where it leads.
+            Basketball is more than a game; it is an opportunity to inspire, develop talent, and bring communities together.
             </p>
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-line pt-6">
               {[
-                ['2,400+', 'young players coached'],
-                ['14', 'community courts restored'],
-                ['60', 'coaches certified'],
+                ['50+', 'young players coached'],
+                // ['14', 'community courts restored'],
+                // ['60', 'coaches certified'],
               ].map(([n, l]) => (
                 <div key={l}>
                   <dt className="sr-only">{l}</dt>
@@ -116,13 +114,13 @@ export default function About(props: Props) {
             </dl>
           </Reveal>
           <Reveal delay={0.06} className="md:order-1">
-            <img src={IMG.clinic} alt="A coach leads a dribbling drill for children on an outdoor court" className="aspect-[4/3] w-full rounded-2xl object-cover md:aspect-[5/6]" />
+            <img src={Coach} alt="Three coaches standing" className="aspect-[4/3] w-full rounded-2xl object-cover md:aspect-[5/6]" />
           </Reveal>
         </Container>
       </section>
 
       {/* CTA */}
-      <section className="py-14 md:py-20">
+      {/* <section className="py-14 md:py-20">
         <Container className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <p className="max-w-xl font-display text-[30px] leading-[1] font-extrabold uppercase sm:text-[40px]">
             The best way to understand LBCL is to be in the building.
@@ -132,7 +130,7 @@ export default function About(props: Props) {
             <Button variant="outline-dark" onClick={() => onNavigate?.('contact')}>Partner with us</Button>
           </div>
         </Container>
-      </section>
+      </section> */}
     </SiteShell>
   )
 }
@@ -153,7 +151,7 @@ const HISTORY = [
 ]
 
 const OBJECTIVES = [
-  { title: 'Showcase local talent', text: 'Give Nigerian players regular, high-quality minutes in front of scouts, national-team coaches and broadcast cameras.' },
+  { title: 'Showcase local talent', text: 'Give  players regular, high-quality minutes in front of scouts, national-team coaches and broadcast cameras.' },
   { title: 'Grow the fanbase', text: 'Make a basketball game an affordable, family-friendly night out that new fans want to come back to.' },
   { title: 'Develop the pathway', text: 'Connect youth clinics, school programmes and franchise academies into one clear route to the pro game.' },
   { title: 'Invest in communities', text: 'Reinvest in courts, coaching and equipment in the neighbourhoods our teams carry the names of.' },

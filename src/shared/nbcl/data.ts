@@ -5,6 +5,15 @@ import Team from "../../assets/TeamImage.jpg";
 import Team2 from "../../assets/TeamImage2.jpg";
 import energy4 from "../../assets/Moments.jpg";
 import energy5 from "../../assets/Energy5.jpg";
+import action1 from "../../assets/Action1.jpg";
+import action2 from "../../assets/Action2.jpg";
+import action3 from "../../assets/Action3.jpg";
+import action4 from "../../assets/Action4.jpg";
+import coachAction1 from "../../assets/CoashAction1.jpg";
+import portraitGallery1 from "../../assets/PortraitGallery1.jpg";
+import portraitGallery2 from "../../assets/PortraitGallery2.jpg";
+import straightGallery1 from "../../assets/StraghtGallery1.jpg";
+import straightGallery2 from "../../assets/StraightGallery2.jpg";
 
 // Temporary licensed/generated photography — swap URLs for official NBCL images.
 const G = "https://cdn.magicpatterns.com/patterns/generated-images/";
@@ -164,38 +173,38 @@ export const COMMUNITY = [
   {
     caption: "Friends who never miss a tip-off",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchFriends,
-    alt: "Friends leaping off a sofa while watching a game at home",
+    src: action1,
+    alt: "Action shot from the game",
   },
   {
     caption: "The viewing centre on a Saturday night",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchCentre,
-    alt: "A packed viewing centre cheering at a big screen",
+    src: action2,
+    alt: "Players in action on the court",
   },
   {
     caption: "Campus screenings under the evening sky",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchUni,
-    alt: "Students on outdoor steps watching a projected game",
+    src: action3,
+    alt: "Game action at the arena",
   },
   {
     caption: "The street court the whole block shows up for",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchLocal,
-    alt: "Residents crowding around an outdoor street court",
+    src: action4,
+    alt: "Players competing on the court",
   },
   {
     caption: "Family day out at the arena",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchFamily,
-    alt: "Parents and two excited daughters cheering in the stands",
+    src: straightGallery1,
+    alt: "Gallery shot from the game",
   },
   {
     caption: "Drums, flags and full voices",
     place: "First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA",
-    src: IMG.watchSupporters,
-    alt: "Supporters waving flags and drumming behind the baseline",
+    src: straightGallery2,
+    alt: "Gallery shot from the arena",
   },
 ];
 

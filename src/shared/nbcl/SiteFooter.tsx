@@ -91,7 +91,7 @@ export function SiteFooter({
 
           <div className="lg:col-span-4">
             <h2 className="text-[12px] font-semibold uppercase tracking-[0.12em] text-white/45">Stay in the game</h2>
-            {subscribed ? (
+            {/* {subscribed ? (
               <p role="status" className="mt-4 rounded-xl bg-green/20 px-4 py-3 text-[14px] text-white">
                 You’re in. Match-day news lands in your inbox every Friday.
               </p>
@@ -117,13 +117,13 @@ export function SiteFooter({
                   {t(lang, 'subscribe')}
                 </button>
               </form>
-            )}
+            )} */}
             <ul className="mt-6 flex flex-col gap-2 text-[14px] text-white/70">
               <li className="flex items-center gap-2">
                 <Mail className="size-4 text-white/40" aria-hidden />
-                <a href="mailto:hello@LBCL.ng" className="hover:text-white">hello@LBCL.ng</a>
-                <span className="text-white/30">·</span>
-                <a href="mailto:lagosbasketballcommunityinfo@gmail.com" className="hover:text-white">Sponsorship</a>
+                <a href="mailto:lagosbasketballcommunityinfo@gmail.com" className="hover:text-white">Official Mail</a>
+                {/* <span className="text-white/30">·</span> */}
+                {/* <a href="mailto:lagosbasketballcommunityinfo@gmail.com" className="hover:text-white">Sponsorship</a> */}
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="size-4 text-white/40" aria-hidden />
@@ -142,7 +142,7 @@ export function SiteFooter({
           <div className="flex items-center gap-4">
             <a href="#privacy" className="hover:text-white">Privacy</a>
             <a href="#terms" className="hover:text-white">Terms</a>
-            <LanguageSelect lang={lang} onChange={onLangChange} up />
+            {/* <LanguageSelect lang={lang} onChange={onLangChange} up /> */}
           </div>
         </div>
       </div>

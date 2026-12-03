@@ -59,7 +59,7 @@ export function SlideCarousel({ slides, label, onOpen }: { slides: Slide[]; labe
       </div>
 
       <div className="mt-4 flex items-center justify-between gap-4">
-        <div role="tablist" aria-label="Choose slide" className="grid flex-1 grid-cols-4 gap-2 sm:max-w-xl">
+        <div role="tablist" aria-label="Choose slide" className="grid cursor-pointer flex-1 grid-cols-4 gap-2 sm:max-w-xl">
           {slides.map((sl, i) => (
             <button
               key={sl.key}
@@ -67,7 +67,7 @@ export function SlideCarousel({ slides, label, onOpen }: { slides: Slide[]; labe
               aria-selected={i === index}
               aria-label={sl.title}
               onClick={() => go(i)}
-              className="group flex min-h-11 flex-col justify-center gap-2 text-left"
+              className="group flex min-h-11 flex-col justify-center cursor-pointer gap-2 text-left"
             >
               <span className={`h-1 rounded-full transition-colors duration-200 ${i === index ? 'bg-yellow' : 'bg-white/25 group-hover:bg-white/50'}`} />
               <span className={`hidden text-[13px] font-semibold uppercase tracking-wide sm:block ${i === index ? 'text-white' : 'text-white/55'}`}>
@@ -77,7 +77,7 @@ export function SlideCarousel({ slides, label, onOpen }: { slides: Slide[]; labe
           ))}
         </div>
         {onOpen && (
-          <button onClick={onOpen} className="min-h-11 shrink-0 text-[14px] font-semibold text-white underline-offset-4 hover:underline">
+          <button onClick={onOpen} className="min-h-11 cursor-pointer shrink-0 text-[14px] font-semibold text-white underline-offset-4 hover:underline">
             Full gallery →
           </button>
         )}

@@ -7,6 +7,15 @@ import { Reveal } from '../shared/nbcl/Reveal'
 import { IMG } from '../shared/nbcl/data'
 import { t, type Lang } from '../shared/nbcl/i18n'
 import type { SiteProps } from '../shared/nbcl/types'
+import action1 from '../assets/Action1.jpg'
+import action2 from '../assets/Action2.jpg'
+import action3 from '../assets/Action3.jpg'
+import action4 from '../assets/Action4.jpg'
+import coachAction1 from '../assets/CoashAction1.jpg'
+import portraitGallery1 from '../assets/PortraitGallery1.jpg'
+import portraitGallery2 from '../assets/PortraitGallery2.jpg'
+import straightGallery1 from '../assets/StraghtGallery1.jpg'
+import straightGallery2 from '../assets/StraightGallery2.jpg'
 
 type Props = Partial<typeof args> & SiteProps
 
@@ -33,7 +42,7 @@ export default function Media(props: Props) {
   return (
     <SiteShell page="media" lang={lang} onLangChange={onLangChange} onNavigate={onNavigate}>
       {/* Featured video */}
-      <section aria-labelledby="media-title" className="pattern-steps bg-charcoal pb-14 text-white md:pb-20">
+      {/* <section aria-labelledby="media-title" className="pattern-steps bg-charcoal pb-14 text-white md:pb-20">
         <Container className="pt-14 md:pt-20">
           <h1 id="media-title" className="font-display text-[44px] leading-[0.9] font-extrabold uppercase tracking-tight sm:text-[64px] lg:text-[80px]">
             {t(lang, 'media')}
@@ -49,14 +58,14 @@ export default function Media(props: Props) {
             </ul>
           </div>
         </Container>
-      </section>
+      </section> */}
 
       {/* Gallery */}
       <section aria-labelledby="gallery" className="py-14 md:py-20">
         <Container>
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionTitle id="gallery">Photo gallery.</SectionTitle>
-            <div role="tablist" aria-label="Filter photos" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 md:mx-0 md:px-0">
+            {/* <div role="tablist" aria-label="Filter photos" className="no-scrollbar -mx-5 flex gap-2 overflow-x-auto px-5 md:mx-0 md:px-0">
               {TAGS.map((c) => (
                 <button
                   key={c}
@@ -70,7 +79,7 @@ export default function Media(props: Props) {
                   {c}
                 </button>
               ))}
-            </div>
+            </div> */}
           </div>
 
           <ul className="mt-10 columns-1 gap-5 sm:columns-2 lg:columns-3">
@@ -169,16 +178,13 @@ const VIDEOS = [
 const TAGS = ['All', 'Action', 'Players', 'Match Day', 'Community']
 
 const PHOTOS = [
-  { src: IMG.players, alt: 'A player in red drives past a defender in blue', caption: 'Driving lane, Matchday 8', tag: 'Action', ratio: 'aspect-[16/9]' },
-  { src: IMG.p2, alt: 'Portrait of Aisha Bello in red', caption: 'Aisha Bello, Surulere Warriors', tag: 'Players', ratio: 'aspect-[4/5]' },
-  { src: IMG.fans, alt: 'Fans with painted faces cheering', caption: 'Green and white in the stands', tag: 'Match Day', ratio: 'aspect-[16/9]' },
-  { src: IMG.street, alt: 'Night-time jump shot on a floodlit street court', caption: 'Friday Night Lights, Mushin', tag: 'Community', ratio: 'aspect-[3/4]' },
-  { src: IMG.moments, alt: 'Team celebration after a game-winner', caption: 'The buzzer-beater', tag: 'Action', ratio: 'aspect-[16/9]' },
-  { src: IMG.p1, alt: 'Portrait of Chukwuemeka Obi in green', caption: 'Chukwuemeka Obi, Yaba Hoopers', tag: 'Players', ratio: 'aspect-[4/5]' },
-  { src: IMG.coach, alt: 'Coach drawing a play during a timeout', caption: 'Timeout, fourth quarter', tag: 'Match Day', ratio: 'aspect-[3/4]' },
-  { src: IMG.watchLocal, alt: 'Crowd around a street court', caption: 'The whole block shows up', tag: 'Community', ratio: 'aspect-[16/10]' },
-  { src: IMG.p3, alt: 'Portrait of Tunde Adeyemi in blue', caption: 'Tunde Adeyemi, Lekki Lions', tag: 'Players', ratio: 'aspect-[4/5]' },
-  { src: IMG.court, alt: 'Empty arena before tip-off', caption: 'Teslim Balogun, before the doors open', tag: 'Match Day', ratio: 'aspect-[16/9]' },
-  { src: IMG.huddle, alt: 'Team huddle at sunset', caption: 'Huddle at golden hour', tag: 'Community', ratio: 'aspect-[4/5]' },
-  { src: IMG.p4, alt: 'Portrait of Ibrahim Musa in yellow', caption: 'Ibrahim Musa, Ikorodu Kings', tag: 'Players', ratio: 'aspect-[4/5]' },
+  { src: action1, alt: 'Action shot from the game', caption: 'Game action, LBCL', tag: 'Action', ratio: 'aspect-[16/9]' },
+  { src: action2, alt: 'Players in action on the court', caption: 'On the court', tag: 'Action', ratio: 'aspect-[16/9]' },
+  { src: action3, alt: 'Game action at the arena', caption: 'Arena action', tag: 'Action', ratio: 'aspect-[4/5]' },
+  { src: action4, alt: 'Players competing on the court', caption: 'Competing hard', tag: 'Action', ratio: 'aspect-[16/9]' },
+  { src: coachAction1, alt: 'Coach in action during the game', caption: 'Coach on the sideline', tag: 'Match Day', ratio: 'aspect-[3/4]' },
+  { src: portraitGallery1, alt: 'Player portrait', caption: 'Player gallery', tag: 'Players', ratio: 'aspect-[4/5]' },
+  { src: portraitGallery2, alt: 'Player portrait', caption: 'Player gallery', tag: 'Players', ratio: 'aspect-[4/5]' },
+  { src: straightGallery1, alt: 'Gallery shot from the game', caption: 'LBCL gallery', tag: 'Community', ratio: 'aspect-[16/10]' },
+  { src: straightGallery2, alt: 'Gallery shot from the arena', caption: 'LBCL gallery', tag: 'Community', ratio: 'aspect-[16/10]' },
 ]

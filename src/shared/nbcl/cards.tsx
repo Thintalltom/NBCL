@@ -42,7 +42,7 @@ export function PlayerCard({
 export function NewsCard({ article, lang = 'en', onOpen }: { article: Article; lang?: Lang; onOpen?: () => void }) {
   return (
     <article className="group flex h-full flex-col">
-      <button onClick={onOpen} className="block overflow-hidden rounded-xl text-left" aria-label={article.title} tabIndex={-1}>
+      <button onClick={onOpen} className="block overflow-hidden cursor-pointer rounded-xl text-left" aria-label={article.title} tabIndex={-1}>
         <img
           src={article.src}
           alt={article.alt}
@@ -55,7 +55,7 @@ export function NewsCard({ article, lang = 'en', onOpen }: { article: Article; l
         <span className="font-semibold text-green">{article.category}</span> · <time>{article.date}</time>
       </p>
       <h3 className="mt-2 font-display text-[24px] leading-[1.1] font-bold">
-        <button onClick={onOpen} className="text-left hover:text-green">
+        <button onClick={onOpen} className="text-left cursor-pointer hover:text-green">
           {article.title}
         </button>
       </h3>

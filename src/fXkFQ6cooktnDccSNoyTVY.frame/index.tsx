@@ -145,11 +145,11 @@ export default function Home(props: Props) {
       </section> */}
 
       {/* 6 — Where Nigeria watches */}
-      <section aria-labelledby="watch-title" className="bg-charcoal py-14 md:py-24">
+      {/* <section aria-labelledby="watch-title" className="bg-charcoal py-14 md:py-24">
         <Container>
           <Reveal className="mb-8 md:mb-10">
             <SectionTitle id="watch-title" tone="light" sub="From the courts to the streets, basketball brings us together.">
-              Where Nigeria watches.
+              Where Lagosians watches.
             </SectionTitle>
           </Reveal>
           <SnapCarousel label="Where Nigeria watches" tone="light" itemClassName="w-[88%] md:w-[calc(66%-12px)] lg:w-[calc(55%-12px)]">
@@ -166,7 +166,7 @@ export default function Home(props: Props) {
             ))}
           </SnapCarousel>
         </Container>
-      </section>
+      </section> */}
 
       {/* 7 — Latest + sponsors (footer follows from the shell) */}
       <section aria-labelledby="latest-title" className="py-14 md:py-24">

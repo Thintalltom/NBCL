@@ -97,7 +97,7 @@ export default function TheGame(props: Props) {
       <section aria-labelledby="season" className="bg-white py-14 md:py-24">
         <Container className="grid gap-10 md:grid-cols-2 lg:gap-16">
           <Reveal>
-            <SectionTitle id="season">Season 3 · 2026/27.</SectionTitle>
+            <SectionTitle id="season">Season 3 · 2027/28.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
               Games run every Friday evening and Saturday afternoon.
                {/* from October to March. Tickets start at ₦2,000,

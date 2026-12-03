@@ -60,9 +60,9 @@ export default function Article(props: Props) {
                   {s.icon}
                 </a>
               ))}
-              <button aria-label="Copy link" className="grid size-11 place-items-center rounded-full border border-charcoal/15 text-charcoal/70 hover:bg-charcoal hover:text-white">
+              {/* <button aria-label="Copy link" className="grid size-11 place-items-center rounded-full border border-charcoal/15 text-charcoal/70 hover:bg-charcoal hover:text-white">
                 <Link2 className="size-[18px]" />
-              </button>
+              </button> */}
             </aside>
           </div>
         </Container>

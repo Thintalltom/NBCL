@@ -23,7 +23,7 @@ export default function Contact(props: Props) {
           <h1 className="font-display text-[44px] leading-[0.9] font-extrabold uppercase tracking-tight sm:text-[64px] lg:text-[80px]">
             {t(lang, 'contact')}
           </h1>
-          <p className="mt-3 max-w-lg text-[16px] text-charcoal/70">Questions, partnerships, press or tickets — we usually reply within two working days.</p>
+          {/* <p className="mt-3 max-w-lg text-[16px] text-charcoal/70">Questions, partnerships, press or tickets — we usually reply within two working days.</p> */}
         </Container>
       </section>
 
@@ -45,7 +45,7 @@ export default function Contact(props: Props) {
               ))}
             </dl>
             <ul className="mt-6 space-y-2 text-[15px] text-charcoal/75">
-              <li className="flex items-center gap-2"><Phone className="size-4 text-green" aria-hidden /><a href="tel:+2348141734132">+234 814 173 4132</a> · Mon–Fri, 9 AM–5 PM</li>
+              <li className="flex items-center gap-2"><Phone className="size-4 text-green" aria-hidden /><a href="tel:+2348141734132">+234 814 173 4132</a> · Fri–Sat, 5 PM–7 PM</li>
               <li className="flex items-start gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-green" aria-hidden />     First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA, LAGOS STATE.</li>
             </ul>
             <ul className="mt-6 flex gap-2" aria-label="LBCL on social media">

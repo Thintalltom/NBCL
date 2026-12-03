@@ -52,5 +52,5 @@ export function t(lang: Lang, key: TKey): string {
   return dict[key][lang] ?? dict[key].en
 }
 
-export const LEAGUE_HUB_URL = 'https://lagos-basketball-community-league.pages.dev/playoffs'
+export const LEAGUE_HUB_URL = 'https://www.lbcl.ng/fixtures'
 export const TICKETS_URL = 'https://tickets.LBCL.ng'

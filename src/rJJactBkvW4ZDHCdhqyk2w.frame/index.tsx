@@ -58,7 +58,7 @@ export default function About(props: Props) {
           <Reveal>
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow">Our mission</h2>
             <p className="mt-4 font-display text-[30px] leading-[1.05] font-bold sm:text-[36px]">
-              To give Lagosian basketball talent a professional, visible and sustainable home — and to make every
+              To give Lagosian basketball talent a professional, visible and sustainable home and to make every
               game a celebration for the community around it.
             </p>
           </Reveal>
@@ -153,7 +153,7 @@ const HISTORY = [
 const OBJECTIVES = [
   { title: 'Showcase local talent', text: 'Give  players regular, high-quality minutes in front of scouts, national-team coaches and broadcast cameras.' },
   { title: 'Grow the fanbase', text: 'Make a basketball game an affordable, family-friendly night out that new fans want to come back to.' },
-  { title: 'Develop the pathway', text: 'Connect youth clinics, school programmes and franchise academies into one clear route to the pro game.' },
-  { title: 'Invest in communities', text: 'Reinvest in courts, coaching and equipment in the neighbourhoods our teams carry the names of.' },
+  // { title: 'Develop the pathway', text: 'Connect youth clinics, school programmes and franchise academies into one clear route to the pro game.' },
+  // { title: 'Invest in communities', text: 'Reinvest in courts, coaching and equipment in the neighbourhoods our teams carry the names of.' },
   { title: 'Build a sustainable league', text: 'Partner with brands that share our values so the league can pay players fairly and grow year on year.' },
 ]

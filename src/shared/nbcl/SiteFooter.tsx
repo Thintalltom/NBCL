@@ -34,7 +34,7 @@ export function SiteFooter({
           <div className="lg:col-span-4">
             <Logo />
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-white/60">
-              Community basketball, played at the highest level Lagos has seen — and growing across Nigeria.
+              Community basketball, played at the highest level Lagos has seen.
             </p>
             <ul className="mt-5 flex gap-1" aria-label="LBCL on social media">
               {SOCIALS.map((s) => (

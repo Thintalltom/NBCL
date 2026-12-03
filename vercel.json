@@ -1,3 +1,17 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/fixtures",
+      "destination": "https://lagos-basketball-community-league.pages.dev/playoffs/fixtures"
+    },
+    {
+      "source": "/fixtures/:path*",
+      "destination": "https://lagos-basketball-community-league.pages.dev/playoffs/fixtures/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }

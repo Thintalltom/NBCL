@@ -19,7 +19,7 @@ export default function TheGame(props: Props) {
     <SiteShell page="game" lang={lang} onLangChange={onLangChange} onNavigate={onNavigate}>
       <PageHeader
         title="The game, the LBCL way."
-        sub="Eight Lagos franchises. Fourteen weeks of regular season. One title. Here’s how it all works."
+        sub=" Here’s how it all works."
         image={TeamImage3}
         alt="A player in red drives past a defender in blue"
       />

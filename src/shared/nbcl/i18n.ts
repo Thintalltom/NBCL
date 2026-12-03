@@ -53,6 +53,6 @@ export function t(lang: Lang, key: TKey): string {
 }
 
 export const LEAGUE_HUB_URL = 'https://fixtures.lbcl.ng'
-export const SCHOOL_URL = 'https://school.lbcl.ng'
-export const WB2_URL = 'https://wb2.lbcl.ng'
+export const SCHOOL_URL = '#'
+export const WB2_URL = '#'
 export const TICKETS_URL = 'https://tickets.LBCL.ng'

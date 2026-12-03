@@ -144,7 +144,7 @@ export const argTypes = {
 }
 
 const HISTORY = [
-  { year: '2026', text: 'LBCL was officially launched in Setember 18.' },
+  { year: '2026', text: 'LBCL was officially launched in September 18.' },
   // { year: '2023', text: 'The league moves indoors to Teslim Balogun Stadium and sells out its first final.' },
   // { year: '2024', text: 'Free youth clinics launch in Mushin and Ajegunle, run by league players.' },
   // { year: '2026', text: 'Becomes LBCL: eight franchises, paid rosters and a national expansion plan.' },

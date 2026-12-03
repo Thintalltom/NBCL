@@ -127,11 +127,11 @@ export function SiteFooter({
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="size-4 text-white/40" aria-hidden />
-                <a href="tel:+2348001234567" className="hover:text-white">+234 800 123 4567</a>
+                <a href="tel:+2348141734132" className="hover:text-white">+234 814 173 4132</a>
               </li>
               <li className="flex items-center gap-2">
-                <MapPin className="size-4 text-white/40" aria-hidden />
-                First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA.
+                <MapPin className="size-8 text-white/40" aria-hidden />
+                First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA, LAGOS STATE.
               </li>
             </ul>
           </div>

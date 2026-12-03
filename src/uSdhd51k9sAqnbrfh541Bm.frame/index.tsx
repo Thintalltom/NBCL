@@ -45,8 +45,8 @@ export default function Contact(props: Props) {
               ))}
             </dl>
             <ul className="mt-6 space-y-2 text-[15px] text-charcoal/75">
-              <li className="flex items-center gap-2"><Phone className="size-4 text-green" aria-hidden /><a href="tel:+2348001234567">+234 800 123 4567</a> · Mon–Fri, 9 AM–5 PM</li>
-              <li className="flex items-start gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-green" aria-hidden />LBCL Office, Teslim Balogun Stadium, Surulere, Lagos</li>
+              <li className="flex items-center gap-2"><Phone className="size-4 text-green" aria-hidden /><a href="tel:+2348141734132">+234 814 173 4132</a> · Mon–Fri, 9 AM–5 PM</li>
+              <li className="flex items-start gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-green" aria-hidden />     First Bank Basketball & Games arena. T.A LAGBAJA CANTONMENT, IKEJA, LAGOS STATE.</li>
             </ul>
             <ul className="mt-6 flex gap-2" aria-label="LBCL on social media">
               {SOCIALS.map((s) => (
@@ -60,7 +60,7 @@ export default function Contact(props: Props) {
           </div>
 
           {/* Form */}
-          <div className="rounded-2xl border border-line bg-white p-6 sm:p-8 lg:p-10">
+          {/* <div className="rounded-2xl border border-line bg-white p-6 sm:p-8 lg:p-10">
             {sent ? (
               <div role="status" className="flex min-h-[420px] flex-col items-start justify-center">
                 <CheckCircle2 className="size-10 text-green" aria-hidden />
@@ -117,7 +117,7 @@ export default function Contact(props: Props) {
                 </button>
               </form>
             )}
-          </div>
+          </div> */}
         </Container>
       </section>
     </SiteShell>
@@ -148,8 +148,8 @@ function Field({ label, id, type = 'text', autoComplete }: { label: string; id: 
 const TOPICS = ['General enquiry', 'Sponsorship & partnership', 'Media & press', 'Tickets']
 
 const DESKS = [
-  { title: 'General enquiries', text: 'Anything about the league, events or getting involved.', email: 'hello@LBCL.ng' },
-  { title: 'Sponsorship & partnerships', text: 'Brand partnerships, team sponsorship and community programmes.', email: 'partners@LBCL.ng' },
-  { title: 'Media & press', text: 'Accreditation, interviews and photo requests.', email: 'media@LBCL.ng' },
-  { title: 'League operations', text: 'Teams, player registration and officiating.', email: 'operations@LBCL.ng' },
+  { title: 'General enquiries', text: 'Anything about the league, events or getting involved.', email: 'lagosbasketballcommunityinfo@gmail.com' },
+  // { title: 'Sponsorship & partnerships', text: 'Brand partnerships, team sponsorship and community programmes.', email: 'lagosbasketballcommunityinfo@gmail.com' },
+  // { title: 'Media & press', text: 'Accreditation, interviews and photo requests.', email: 'media@LBCL.ng' },
+  // { title: 'League operations', text: 'Teams, player registration and officiating.', email: 'operations@LBCL.ng' },
 ]

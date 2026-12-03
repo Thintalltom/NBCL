@@ -86,8 +86,8 @@ export default function Media(props: Props) {
             {photos.map((p, i) => (
               <li key={p.src + p.tag} className="mb-5 break-inside-avoid">
                 <Reveal>
-                  <button onClick={() => setLightbox(i)} className="group block w-full overflow-hidden rounded-xl text-left" aria-label={`Open photo: ${p.alt}`}>
-                    <img src={p.src} alt={p.alt} className={`w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03] ${p.ratio}`} />
+                  <button onClick={() => setLightbox(i)} className="group relative block w-full overflow-hidden rounded-xl text-left" aria-label={`Open photo: ${p.alt}`}>
+                    <GalleryImg src={p.src} alt={p.alt} fit={p.fit} ratio={p.ratio} />
                   </button>
                   <p className="mt-2 flex justify-between text-[13px] text-charcoal/60">
                     <span>{p.caption}</span>
@@ -169,6 +169,23 @@ function VideoTile({ v, large }: { v: (typeof VIDEOS)[number]; large?: boolean }
   )
 }
 
+function GalleryImg({ src, alt, fit, ratio }: { src: string; alt: string; fit?: string; ratio: string }) {
+  const [loaded, setLoaded] = useState(false)
+  return (
+    <>
+      {!loaded && <div className={`w-full animate-pulse bg-charcoal/20 ${ratio}`} />}
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        className={`w-full transition-all duration-500 ease-out group-hover:scale-[1.03] ${fit ?? 'object-cover'} ${ratio} ${loaded ? 'opacity-100' : 'opacity-0 absolute inset-0'}`}
+      />
+    </>
+  )
+}
+
 const VIDEOS = [
   { title: 'Season 3 opening night — full highlights', meta: 'Yaba Hoopers vs Surulere Warriors · 6 Dec 2026', duration: '8:42', src: IMG.hero },
   { title: 'Obi’s buzzer-beater from every angle', meta: 'Matchday 7', duration: '1:16', src: IMG.moments },
@@ -178,13 +195,13 @@ const VIDEOS = [
 const TAGS = ['All', 'Action', 'Players', 'Match Day', 'Community']
 
 const PHOTOS = [
-  { src: action1, alt: 'Action shot from the game', caption: 'Game action, LBCL', tag: 'Action', ratio: 'aspect-[16/9]' },
-  { src: action2, alt: 'Players in action on the court', caption: 'On the court', tag: 'Action', ratio: 'aspect-[16/9]' },
-  { src: action3, alt: 'Game action at the arena', caption: 'Arena action', tag: 'Action', ratio: 'aspect-[4/5]' },
-  { src: action4, alt: 'Players competing on the court', caption: 'Competing hard', tag: 'Action', ratio: 'aspect-[16/9]' },
-  { src: coachAction1, alt: 'Coach in action during the game', caption: 'Coach on the sideline', tag: 'Match Day', ratio: 'aspect-[3/4]' },
-  { src: portraitGallery1, alt: 'Player portrait', caption: 'Player gallery', tag: 'Players', ratio: 'aspect-[4/5]' },
-  { src: portraitGallery2, alt: 'Player portrait', caption: 'Player gallery', tag: 'Players', ratio: 'aspect-[4/5]' },
-  { src: straightGallery1, alt: 'Gallery shot from the game', caption: 'LBCL gallery', tag: 'Community', ratio: 'aspect-[16/10]' },
-  { src: straightGallery2, alt: 'Gallery shot from the arena', caption: 'LBCL gallery', tag: 'Community', ratio: 'aspect-[16/10]' },
+  { src: action1, alt: 'Action shot from the game', caption: 'Game action, LBCL', tag: 'Action', ratio: 'aspect-[16/9]', fit: 'object-cover' },
+  { src: action2, alt: 'Players in action on the court', caption: 'On the court', tag: 'Action', ratio: 'aspect-[16/9]', fit: 'object-cover' },
+  { src: action3, alt: 'Game action at the arena', caption: 'Arena action', tag: 'Action', ratio: 'aspect-[4/5]', fit: 'object-cover' },
+  { src: action4, alt: 'Players competing on the court', caption: 'Competing hard', tag: 'Action', ratio: 'aspect-[16/9]', fit: 'object-cover' },
+  { src: coachAction1, alt: 'Coach in action during the game', caption: 'Coach on the sideline', tag: 'Match Day', ratio: 'aspect-[3/4]', fit: 'object-cover' },
+  { src: portraitGallery1, alt: 'Player portrait', caption: 'Coach on the sideline', tag: 'Match Day', ratio: 'aspect-auto', fit: 'object-contain' },
+  { src: portraitGallery2, alt: 'Player portrait', caption: 'Community gallery', tag: 'Community', ratio: 'aspect-auto', fit: 'object-contain' },
+  { src: straightGallery1, alt: 'Gallery shot from the game', caption: 'Player gallery', tag: 'Player', ratio: 'aspect-auto', fit: 'object-contain' },
+  { src: straightGallery2, alt: 'Gallery shot from the arena', caption: 'Player gallery', tag: 'Player', ratio: 'aspect-auto', fit: 'object-contain' },
 ]

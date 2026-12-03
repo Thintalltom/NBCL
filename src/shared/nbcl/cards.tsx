@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import type { Article } from './data'
 import { t, type Lang } from './i18n'
 
@@ -9,15 +9,18 @@ export function PlayerCard({
   player: { name: string; team: string; number: number; position: string; src: string; accent: string }
   lang?: Lang
 }) {
+  const [loaded, setLoaded] = useState(false)
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white">
       <div className="relative aspect-[4/5] overflow-hidden bg-charcoal">
+        {!loaded && <div className="absolute inset-0 animate-pulse bg-charcoal/30" />}
         <img
           src={player.src}
           alt={`Portrait of ${player.name}`}
           loading="lazy"
           decoding="async"
-          className="size-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+          onLoad={() => setLoaded(true)}
+          className={`size-full object-cover object-top transition-all duration-500 ease-out group-hover:scale-[1.03] ${loaded ? 'opacity-100' : 'opacity-0'}`}
         />
         <span
           className="absolute top-3 left-3 grid h-12 min-w-12 place-items-center rounded-lg px-2 font-display text-[28px] font-extrabold"

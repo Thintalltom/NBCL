@@ -14,7 +14,7 @@ export function Logo({ tone = 'light', compact = false }: { tone?: 'light' | 'da
           ))}
         </span>
         {!compact && (
-          <span className="mt-0.5 hidden flex-col sm:flex">
+          <span className="mt-0.5 flex flex-col">
             <span className={`text-[10.5px] font-medium tracking-wide ${tone === 'light' ? 'text-white/60' : 'text-muted'}`}>
               Lagos Basketball Community League
             </span>

@@ -20,7 +20,7 @@ const dict = {
   media: { en: 'Media', pcm: 'Media', yo: 'Àwòrán', ha: 'Hotuna', ig: 'Foto' },
   contact: { en: 'Contact', pcm: 'Contact Us', yo: 'Kàn Sí Wa', ha: 'Tuntuɓe Mu', ig: 'Kpọtụrụ Anyị' },
   hub: { en: 'League Hub', pcm: 'League Hub', yo: 'Ibùdó Líìgì', ha: 'Cibiyar Gasa', ig: 'Ebe Asọmpi' },
-  tickets: { en: 'Get Tickets', pcm: 'Buy Ticket', yo: 'Ra Tíkẹ́ẹ̀tì', ha: 'Sayi Tikiti', ig: 'Zụta Tiketi' },
+  tickets: { en: 'Leagues', pcm: 'Buy Ticket', yo: 'Ra Tíkẹ́ẹ̀tì', ha: 'Sayi Tikiti', ig: 'Zụta Tiketi' },
   explore: { en: 'Explore LBCL', pcm: 'Check LBCL', yo: 'Ṣàwárí LBCL', ha: 'Bincika LBCL', ig: 'Chọpụta LBCL' },
   fixtures: { en: 'View All Fixtures', pcm: 'See All Fixtures', yo: 'Wo Gbogbo Ìdíje', ha: 'Duba Duk Wasanni', ig: 'Lee Egwuregwu Niile' },
   learn: { en: 'Learn More', pcm: 'Learn More', yo: 'Kọ́ Síi', ha: 'Ƙara Koyo', ig: 'Mụtakwuo' },
@@ -55,4 +55,4 @@ export function t(lang: Lang, key: TKey): string {
 export const LEAGUE_HUB_URL = 'https://fixtures.lbcl.ng'
 export const SCHOOL_URL = '#'
 export const WB2_URL = '#'
-export const TICKETS_URL = 'https://tickets.LBCL.ng'
+export const TICKETS_URL = 'https://fixtures.lbcl.ng'

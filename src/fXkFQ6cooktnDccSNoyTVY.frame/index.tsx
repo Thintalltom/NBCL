@@ -63,7 +63,7 @@ export default function Home(props: Props) {
               transition={{ duration: 0.3, ease }}
               className="mt-8 flex flex-col gap-3 sm:flex-row"
             >
-              {/* <Button variant="gold" href={TICKETS_URL}>{t(lang, 'tickets')}</Button> */}
+              <Button variant="gold" href={TICKETS_URL} >{t(lang, 'tickets')}</Button>
               <Button variant="outline-light" onClick={() => onNavigate?.('game')}>{t(lang, 'explore')}</Button>
             </motion.div>
           </motion.div>

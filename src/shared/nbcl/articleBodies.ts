@@ -1,9 +1,16 @@
 export const ARTICLE_BODIES: Record<string, { body: string[]; quote?: { text: string; by: string } }> = {
+  'Girls-basketball': {
+    body: [
+      'This  hybridizied championship  format is designed to elevate two clubs to the lbcl  super league. The league will feature 6-8 new clubs  and the bottom two clubs from the super league  fighting to remain in the super league for the coming 2027 season'
+  
+    ],
+    quote: { text: 'The B League[ Feeder/ Play-In]  The Maiden Edition Of The B League  Will Be Played In April 2027', by: 'LBCL Management' },
+  },
   'season-launch': {
     body: [
-      'Season 3 of LBCL officially tipped off with a launch evening at the Indoor Sports Hall in Teslim Balogun Stadium, where captains from all eight franchises took the floor in front of fans, families and partners.',
-      'The headline news: four community franchises join the league this year, prize money doubles, and every student with a valid ID gets free entry to regular-season games. The opening weekend features Yaba Hoopers against Surulere Warriors in a rematch of last season’s final.',
-      'League organisers also confirmed a new broadcast partnership that will put two games a week on free-to-air television and stream every game online.',
+      ' Lbcl  super league  the just  concluded 2026 innugural season  comprised of 10 clubs in the state  with each club playing over 18 regular season games  and action packed post season championships, the league ran for 10 weeks [ september to november] .',
+      // 'The headline news: four community franchises join the league this year, prize money doubles, and every student with a valid ID gets free entry to regular-season games. The opening weekend features Yaba Hoopers against Surulere Warriors in a rematch of last season’s final.',
+      // 'League organisers also confirmed a new broadcast partnership that will put two games a week on free-to-air television and stream every game online.',
     ],
     quote: { text: 'We said we would build a league Lagos could be proud of. Now we are building one Nigeria can be proud of.', by: 'LBCL Commissioner' },
   },

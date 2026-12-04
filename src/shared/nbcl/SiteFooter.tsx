@@ -84,6 +84,11 @@ export function SiteFooter({
                   WB2 <ArrowUpRight className="size-3.5" aria-hidden />
                 </a>
               </li>
+              <li>
+                <a href={WB2_URL} target="_blank" rel="noopener noreferrer" className={linkCls}>
+                  IBOA <ArrowUpRight className="size-3.5" aria-hidden />
+                </a>
+              </li>
             </ul>
           </div>
 

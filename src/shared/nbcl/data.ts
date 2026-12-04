@@ -222,21 +222,21 @@ export type Article = {
 export const ARTICLES: Article[] = [
   {
     id: "season-launch",
-    title: "Just completed the tournament",
+    title: "Lbcl just concluded the 2026 inaugural season",
     date: "28 November 2026",
     category: "League",
-    excerpt: "Cantonment braves Versus Campos basketball",
+    excerpt: "Season  comprised of 10 clubs",
     src: Team,
     alt: "Team Image",
     readTime: "2 min read",
   },
   {
     id: "Girls-basketball",
-    title: "Starting the female basketball early 2027",
+    title: "The  2027 Season Begins In August",
     date: "21 November 2026",
     category: "League",
     excerpt:
-      "League players and coaches ran ball-handling and shooting drills for children aged 9 to 15 across two Saturday sessions.",
+      "The B League[ Feeder/ Play-In]  The Maiden Edition Of The B League  Will Be Played In April 2027",
     src: Team2,
     alt: "A coach demonstrates dribbling to a line of children",
     readTime: "3 min read",
@@ -284,10 +284,5 @@ export const ARTICLES: Article[] = [
 ];
 
 export const SPONSORS = [
-  "Eko Energy",
-  "Lagos Sports Commission",
-  "Naija Telecom",
-  "Oando Waters",
-  "Zenith Kicks",
-  "Lagos Sports Radio",
+  { name: 'Independent Basketball Officials Association', href: '#' },
 ];

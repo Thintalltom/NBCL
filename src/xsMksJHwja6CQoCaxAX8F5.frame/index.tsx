@@ -54,22 +54,20 @@ export default function TheGame(props: Props) {
       <section aria-labelledby="how" className="pattern-steps bg-green-deep py-14 text-white md:py-24">
         <Container>
           <Reveal>
-            <SectionTitle id="how" tone="light" sub="One season, four stages, from opening tip to the championship.">
-              How the league works.
+            <SectionTitle id="how" tone="light" sub="Who can play in the Lagos Basketball Community League.">
+              Player eligibility.
             </SectionTitle>
           </Reveal>
-          <ol className="mt-10 grid gap-8 md:grid-cols-4 md:gap-6">
-            {STAGES.map((s, i) => (
-              <Reveal key={s.title} delay={i * 0.05}>
+          <ul className="mt-10 grid gap-6 md:grid-cols-2">
+            {ELIGIBILITY.map((e, i) => (
+              <Reveal key={e.title} delay={i * 0.05}>
                 <li className="border-t-2 border-yellow/70 pt-5">
-                  <span className="font-display text-[15px] font-bold text-yellow">Stage {i + 1}</span>
-                  <h3 className="mt-1 font-display text-[26px] leading-tight font-bold uppercase">{s.title}</h3>
-                  <p className="mt-1 text-[13px] font-semibold text-white/60">{s.when}</p>
-                  <p className="mt-3 text-[15px] leading-relaxed text-white/80">{s.text}</p>
+                  <h3 className="font-display text-[22px] leading-tight font-bold uppercase">{e.title}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-white/80">{e.text}</p>
                 </li>
               </Reveal>
             ))}
-          </ol>
+          </ul>
         </Container>
       </section>
 
@@ -97,11 +95,9 @@ export default function TheGame(props: Props) {
       <section aria-labelledby="season" className="bg-white py-14 md:py-24">
         <Container className="grid gap-10 md:grid-cols-2 lg:gap-16">
           <Reveal>
-            <SectionTitle id="season">Season 3 · 2027/28.</SectionTitle>
+            <SectionTitle id="season"> 2027 SEASON </SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-              Games run every Friday evening and Saturday afternoon.
-               {/* from October to March. Tickets start at ₦2,000,
-              and students with a valid ID get in free to regular-season games. */}
+Begins In August With 27 Regular Season Games Over 16 Weeks August To November
             </p>
             {/* <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button variant="green" href={TICKETS_URL}>{t(lang, 'tickets')}</Button>
@@ -163,17 +159,18 @@ export const argTypes = {
 }
 
 const FACTS: [string, string][] = [
-  ['4', 'Matches per week'],
-  ['14', 'Regular-season games each'],
-  ['4', 'Teams reach the playoffs'],
+  ['600000', 'Online Viewers'],
+  ['1000 ', 'Highlight Reels'],
+  ['70', 'Games'],
   // ['₦2k', 'Tickets from'],
 ]
 
-const STAGES = [
-  { title: 'Preseason', when: 'September', text: 'Open trials and the LBCL Draft, where franchises pick from the best community and university players.' },
-  { title: 'Regular season', when: 'October – February', text: 'Each team plays 14 games, home and away. Two points for a win, one for a loss.' },
-  { title: 'Playoffs', when: 'March', text: 'The top four meet in best-of-three semi-finals. Higher seed hosts games one and three.' },
-  { title: 'Finals', when: 'Late March', text: 'A single championship game at Teslim Balogun Stadium, the biggest night of the LBCL year.' },
+const ELIGIBILITY = [
+  { title: 'Lagos clubs only', text: 'The LBCL is comprised strictly of basketball clubs in Lagos that reside in the various neighbourhood basketball communities, covering the length and breadth of Lagos State.' },
+  { title: 'Lagos residency', text: 'Players must be resident in Lagos State with documented proof of residence for a minimum of 24 months.' },
+  { title: 'Student eligibility', text: 'Players actively enrolled as students in any Lagos State or federal college within the state are eligible regardless of residency duration.' },
+  { title: 'Homegrown talent', text: 'These rules ensure the LBCL is 100% homegrown — the highest concentration of domestic talent in any professional sports league in Nigeria.' },
+    { title: 'Age Eligibility', text: 'Half under 34years' },
 ]
 
 const RULES: [string, string][] = [

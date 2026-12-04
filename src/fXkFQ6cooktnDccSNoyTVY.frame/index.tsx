@@ -91,11 +91,10 @@ export default function Home(props: Props) {
       <section aria-labelledby="about-title" className="py-14 md:py-24">
         <Container className="grid items-center gap-10 md:grid-cols-2 lg:gap-16">
           <Reveal>
-            <SectionTitle id="about-title">More than basketball. This is our culture.</SectionTitle>
+            <SectionTitle id="about-title">Great basketball cities aren’t defined by their size. </SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-              LBCL started on the outdoor courts of Lagos, where the talent was always there and the stage wasn’t.
-              Today we give Nigerian players a professional platform close to home with real seasons, real crowds
-              and a path from the street court to the national team.
+            They’re defined by their passion for the game. <br />
+              We are proudly Lagos and making  world class basketball and entertainment accessible in people’s own neighbourhoods. That is who we are today.
             </p>
             {/* <p className="mt-4 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
               Every game funds youth clinics, coaching and community courts in the neighbourhoods our teams represent.
@@ -120,8 +119,10 @@ export default function Home(props: Props) {
       <section aria-labelledby="energy-title" className="pattern-steps bg-green-deep py-14 md:py-24">
         <Container>
           <Reveal>
-            <SectionTitle id="energy-title" tone="light" sub="Experience the passion, the players and the atmosphere of Nigerian basketball.">
-              Feel the energy.
+            <SectionTitle id="energy-title" tone="light" sub="Young and exicting new generation of players 
+Fastest growing fanbase on all platforms 
+.">
+              THE LBCL IS A GROWING  MOVEMENT .
             </SectionTitle>
           </Reveal>
           <Reveal className="mt-8 md:mt-10">
@@ -183,18 +184,19 @@ export default function Home(props: Props) {
             ))}
           </div>
 
-          {/* <div className="mt-16 border-t border-line pt-8 md:mt-20">
+          <div className="mt-16 border-t border-line pt-8 md:mt-20">
             <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:gap-10">
               <h2 className="shrink-0 text-[13px] font-semibold text-muted">Sponsors &amp; partners</h2>
-              <ul className="grid flex-1 grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 lg:grid-cols-6">
-                {SPONSORS.map((s) => (
-                  <li key={s} className="flex h-10 items-center justify-center rounded-md text-center font-display text-[17px] leading-tight font-bold uppercase tracking-wide text-charcoal/45">
-                    {s}
-                  </li>
-                ))}
-              </ul>
+              <ul className="flex flex-col gap-4">
+  {SPONSORS.map((s) => (
+    <a href={s.href} key={s.name} className="whitespace-nowrap font-display text-[17px] leading-tight font-bold uppercase tracking-wide text-charcoal/45 hover:text-charcoal transition-colors">
+      {s.name}
+    </a>
+  ))}
+</ul>
+
             </div>
-          </div> */}
+          </div>
         </Container>
       </section>
     </SiteShell>

@@ -17,7 +17,7 @@ export default function About(props: Props) {
     <SiteShell page="about" lang={lang} onLangChange={onLangChange} onNavigate={onNavigate}>
       <PageHeader
         title="Our community, Our league."
-        sub="LBCL is a community-rooted basketball league giving Nigerian talent a professional stage at home."
+        sub="A New Era Of Semi-Professional Basketball  Has Began In Lagos With Arrival Of The Lagos Basketball Community League "
         image={IMG.court}
         alt="An indoor Nigerian arena lit before a game"
       />
@@ -26,10 +26,15 @@ export default function About(props: Props) {
       <section aria-labelledby="story" className="py-14 md:py-24">
         <Container className="grid gap-10 md:grid-cols-2 lg:gap-16">
           <Reveal>
-            <SectionTitle id="story">From the street court to the arena.</SectionTitle>
+            <SectionTitle id="story">A NEW ERA OF SEMI-PROFESSIONAL BASKETBALL</SectionTitle>
             <div className="mt-5 space-y-4 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
               <p>
-                LBCL began as the Lagos Basketball Community League weekend games between neighbourhood teams in Lagos.
+              The  Biggest & Fastest Growing  Basketball  League In  Sub-Saharan Africa. Lbcl Is A Two Tier Basketball  League With Over 300 Players  Participating  In Both Leagues  Lbcl  Super League And The B League 
+              </p>
+              <p> 
+                The league boasts the youngest fan base in African professional sport, half under age 34, and one of the fastest-growing audiences in the country, 
+With over 600000 online views of  over 1000 highlight reels from the over 70 games played this season
+. This momentum reflects the  LBCL’s ability to deliver dynamic, thrilling gameplay while connecting deeply with a new generation of fans and expanding basketball’s cultural economic footprint  in the state and across .the country
               </p>
               {/* <p>
                 We built the league so Nigeria’s best young players would not have to leave home to be seen. Today
@@ -76,7 +81,7 @@ export default function About(props: Props) {
       <section aria-labelledby="objectives" className="py-14 md:py-24">
         <Container className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <Reveal>
-            <SectionTitle id="objectives" sub="What every season, every team and every partnership is measured against.">
+            <SectionTitle id="objectives" sub="The Lbcl Is  Privately Owned &  Organized  By The Lbcl Management  Ltd  This Marks A Major Investment  In The  Sport And Entertainment In Lagos State">
               What we’re here to do.
             </SectionTitle>
           </Reveal>
@@ -91,19 +96,43 @@ export default function About(props: Props) {
         </Container>
       </section>
 
+      {/* Clubs */}
+      <section aria-labelledby="clubs" className="pattern-steps bg-charcoal py-14 text-white md:py-24">
+        <Container>
+          <Reveal>
+            <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow">LBCL Management Ltd</p>
+            <p className="mt-4 max-w-3xl font-display text-[28px] leading-[1.1] font-bold sm:text-[36px]">
+              The LBCL is privately owned and organised by LBCL Management Ltd — a major investment in sport and entertainment in Lagos State.
+            </p>
+          </Reveal>
+          <ul className="mt-12 grid gap-4 sm:grid-cols-3">
+            {CLUBS.map((c) => (
+              <Reveal key={c}>
+                <li className="rounded-2xl border border-white/10 px-6 py-5">
+                  <p className="font-display text-[20px] font-bold uppercase text-white">{c}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ul>
+        </Container>
+      </section>
+
       {/* Grassroots */}
       <section aria-labelledby="grassroots" className="bg-white py-14 md:py-24">
         <Container className="grid items-center gap-10 md:grid-cols-2 lg:gap-16">
           <Reveal className="md:order-2">
             <SectionTitle id="grassroots">Our commitment starts at the grassroots.</SectionTitle>
             <p className="mt-5 text-[16px] leading-relaxed text-charcoal/75 sm:text-[17px]">
-            Basketball is more than a game; it is an opportunity to inspire, develop talent, and bring communities together.
+           Lagos has the largest basketball  community  in any african city 
+With over 60 active neighbourhood basketball playing communities in the state.
+All this neighbourhood  basketball communities make up the lagos basketball  community  at large
+
             </p>
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-line pt-6">
               {[
-                ['50+', 'young players coached'],
-                // ['14', 'community courts restored'],
-                // ['60', 'coaches certified'],
+                ['300+', 'Players'],
+                ['10', 'Clubs'],
+               ['18', 'Seasons'],
               ].map(([n, l]) => (
                 <div key={l}>
                   <dt className="sr-only">{l}</dt>
@@ -151,9 +180,15 @@ const HISTORY = [
 ]
 
 const OBJECTIVES = [
-  { title: 'Showcase local talent', text: 'Give  players regular, high-quality minutes in front of scouts, national-team coaches and broadcast cameras.' },
-  { title: 'Grow the fanbase', text: 'Make a basketball game an affordable, family-friendly night out that new fans want to come back to.' },
+  { title: 'Showcase local talent', text: 'The LBCL is where High performance meets homegrown talent.' },
+  { title: 'Timeline', text: 'Running from August through November, the LBCL’s season is a showcase of top basketball talent and a hub for fast-paced, high-energy fan excitement.' },
   // { title: 'Develop the pathway', text: 'Connect youth clinics, school programmes and franchise academies into one clear route to the pro game.' },
   // { title: 'Invest in communities', text: 'Reinvest in courts, coaching and equipment in the neighbourhoods our teams carry the names of.' },
-  { title: 'Build a sustainable league', text: 'Partner with brands that share our values so the league can pay players fairly and grow year on year.' },
+  { title: 'Build a sustainable league', text: 'The leagues eligibility  rules the league is 100% is home grown  talent from community Basketball  ACADEMIES, the highest concentration of domestic talent in any professional sports league in the country' },
+]
+
+const CLUBS = [
+  'Unilag Phoenix Basketball Club',
+  'Yaba Tigers Basketball Club',
+  'Lekki Thunder',
 ]

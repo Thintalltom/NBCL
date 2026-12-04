@@ -20,6 +20,7 @@ const HUB_LINKS = [
   { label: 'League', href: LEAGUE_HUB_URL },
   { label: 'Secondary School Circuit', href: SCHOOL_URL },
   { label: 'WB2', href: WB2_URL },
+  { label: 'IBOA', href: WB2_URL },
 ]
 
 export function SiteNav({
@@ -79,7 +80,7 @@ export function SiteNav({
             <button
               onClick={() => setHubOpen((o) => !o)}
               aria-expanded={hubOpen}
-              className="flex min-h-11 items-center gap-1 whitespace-nowrap px-3 text-[14px] font-medium text-white/65 transition-colors duration-150 hover:text-white"
+              className="flex min-h-11 items-center gap-1 whitespace-nowrap px-3 text-[14px] font-medium cursor-pointer text-white/65 transition-colors duration-150 hover:text-white"
             >
               {t(lang, 'hub')}
               <ChevronDown className={`size-3.5 transition-transform duration-200 ${hubOpen ? 'rotate-180' : ''}`} aria-hidden />

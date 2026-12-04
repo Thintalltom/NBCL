@@ -97,7 +97,7 @@ With over 600000 online views of  over 1000 highlight reels from the over 70 gam
       </section>
 
       {/* Clubs */}
-      <section aria-labelledby="clubs" className="pattern-steps bg-charcoal py-14 text-white md:py-24">
+      {/* <section aria-labelledby="clubs" className="pattern-steps bg-charcoal py-14 text-white md:py-24">
         <Container>
           <Reveal>
             <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-yellow">LBCL Management Ltd</p>
@@ -115,7 +115,7 @@ With over 600000 online views of  over 1000 highlight reels from the over 70 gam
             ))}
           </ul>
         </Container>
-      </section>
+      </section> */}
 
       {/* Grassroots */}
       <section aria-labelledby="grassroots" className="bg-white py-14 md:py-24">

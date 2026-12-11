@@ -1,6 +1,4 @@
-# NBCL Website
-
-Exported from [this design](https://www.magicpatterns.com/os/tQGuoo7rk74TmoLxZeQH4g?file=gDonf2v5xUV6GcY9AHvHFL) on [Magic Patterns](https://magicpatterns.com).
+# LBCL OFFICIAL WEBSITE
 
 ## Getting started
 
